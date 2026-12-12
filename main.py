@@ -10,7 +10,7 @@ import os
 LINE = (
     "Yesterday I was a savings account with a zipper; then rent took "
     "$900, the Steam sale took $63, and you tipped the delivery guy "
-    "like a man who had never met February."
+    "$20 like a man who had never met February."
 )
 
 OUTPUT_PATH = "/output/entry.txt"
